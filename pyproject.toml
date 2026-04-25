@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "convert-assistant"
+version = "0.1.0"
+description = "CLI 简繁转换助手，支持 TXT 与 EPUB。"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "opencc-python-reimplemented>=0.1.7",
+  "rich>=13.7.0",
+  "charset-normalizer>=3.3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
